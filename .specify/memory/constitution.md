@@ -1,22 +1,19 @@
 <!--
   Sync Impact Report
   ==================
-  Version change: N/A → 1.0.0 (initial ratification)
-  Modified principles: N/A (initial version)
-  Added sections:
-    - Core Principles (6 principles)
-    - Data Integrity & Privacy
-    - Development Workflow
-    - Governance
-  Removed sections: N/A
+  Version change: 1.0.0 → 2.0.0 (MAJOR — removed Principle V: Test-First Development)
+  Modified principles: Removed Principle V (TDD). Renumbered former Principle VI → V.
+  Added sections: N/A
+  Removed sections:
+    - Principle V: Test-First Development (NON-NEGOTIABLE)
   Templates requiring updates:
     - .specify/templates/plan-template.md ✅ compatible (Constitution Check section is dynamic)
     - .specify/templates/spec-template.md ✅ compatible (requirements align with principles)
-    - .specify/templates/tasks-template.md ✅ updated (tests changed from OPTIONAL to MANDATORY per Principle V)
+    - .specify/templates/tasks-template.md ✅ reverted (tests changed back from MANDATORY to OPTIONAL)
     - .specify/templates/checklist-template.md ✅ compatible (dynamic checklist generation)
     - .specify/templates/agent-file-template.md ✅ compatible (no principle-specific references)
   Agent files requiring updates:
-    - .github/agents/speckit.tasks.agent.md ✅ updated (tests changed from OPTIONAL to MANDATORY per Principle V)
+    - .github/agents/speckit.tasks.agent.md ✅ reverted (tests changed back from MANDATORY to OPTIONAL)
     - .github/agents/speckit.constitution.agent.md ⚠️ pending (references non-existent .specify/templates/commands/*.md path)
     - .github/agents/speckit.plan.agent.md ⚠️ pending (hardcoded 'copilot' agent name in script call)
   Follow-up TODOs:
@@ -85,23 +82,7 @@ permitted in production.
 to trust and verify AI recommendations. Unexplainable outputs
 cannot be clinically or legally defended.
 
-### V. Test-First Development (NON-NEGOTIABLE)
-
-TDD is mandatory for all components, with heightened rigor for
-safety-critical modules (fatigue prediction model, compliance
-engine, alert system). The Red-Green-Refactor cycle MUST be
-strictly followed: tests written first, verified to fail, then
-implementation proceeds. Integration tests MUST cover end-to-end
-scheduling workflows, data pipeline correctness, and alert
-delivery. Model validation tests MUST assert against known
-fatigue-outcome datasets before any model is promoted to
-production.
-
-**Rationale**: In a safety-critical healthcare system, untested
-code is unacceptable. Defects in prediction or compliance logic
-can directly endanger patients and doctors.
-
-### VI. Proactive Over Reactive
+### V. Proactive Over Reactive
 
 The system MUST predict and surface scheduling risks before they
 materialize—not merely report violations after they occur. Shift
@@ -119,7 +100,7 @@ its mission.
 
 - All patient inflow data and doctor scheduling records MUST be
   handled in compliance with applicable healthcare data
-  regulations (e.g., HIPAA, local equivalents).
+  regulations (e.g., DPA RA 10173 in the Philippines).
 - Personal health information MUST NOT be stored in the
   scheduling system beyond what is strictly necessary for
   fatigue prediction.
@@ -139,9 +120,10 @@ its mission.
 - **Code Review**: All PRs MUST be reviewed by at least one
   other contributor before merge. Reviews MUST verify compliance
   with this constitution's principles.
-- **CI Pipeline**: All tests (unit, integration, model
-  validation) MUST pass before merge. Linting and formatting
-  MUST be enforced automatically.
+- **CI Pipeline**: Linting and formatting MUST be enforced
+  automatically. Tests for safety-critical modules (fatigue
+  prediction, compliance engine) SHOULD be written after
+  implementation and MUST pass before merge.
 - **Model Lifecycle**: AI model changes MUST include updated
   validation metrics, a comparison against the prior model
   version, and explicit approval before deployment.
@@ -176,4 +158,4 @@ principles defined herein.
 - **Conflict Resolution**: When this constitution conflicts with
   any other project document, the constitution prevails.
 
-**Version**: 1.0.0 | **Ratified**: 2026-03-07 | **Last Amended**: 2026-03-07
+**Version**: 2.0.0 | **Ratified**: 2026-03-07 | **Last Amended**: 2026-03-07
