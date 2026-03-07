@@ -68,7 +68,7 @@ The tasks.md should be immediately executable - each task must be specific enoug
 
 **CRITICAL**: Tasks MUST be organized by user story to enable independent implementation and testing.
 
-**Tests are MANDATORY**: TDD is non-negotiable per constitution Principle V. Test tasks MUST be generated for all components. Safety-critical modules (fatigue prediction, compliance engine, alert system) require heightened test rigor including model validation tests.
+**Tests are OPTIONAL**: Only generate test tasks if explicitly requested in the feature specification or if user requests TDD approach.
 
 ### Checklist Format (REQUIRED)
 

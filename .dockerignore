@@ -1,0 +1,40 @@
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Testing
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Specs / docs
+specs/
+.specify/
+.github/
+*.md

@@ -1,0 +1,101 @@
+doctor_email,shift_date,start_time,end_time,department_name,shift_type
+ana.garcia@hospital.ph,2025-09-08,07:00,15:00,Emergency,DAY
+ana.garcia@hospital.ph,2025-09-09,07:00,15:00,Emergency,DAY
+ana.garcia@hospital.ph,2025-09-10,15:00,23:00,Emergency,EVENING
+ana.garcia@hospital.ph,2025-09-12,23:00,07:00,Emergency,NIGHT
+ana.garcia@hospital.ph,2025-09-14,07:00,15:00,Emergency,DAY
+luis.santos@hospital.ph,2025-09-08,15:00,23:00,Emergency,EVENING
+luis.santos@hospital.ph,2025-09-09,23:00,07:00,Emergency,NIGHT
+luis.santos@hospital.ph,2025-09-11,07:00,15:00,Emergency,DAY
+luis.santos@hospital.ph,2025-09-12,07:00,15:00,Emergency,DAY
+luis.santos@hospital.ph,2025-09-13,15:00,23:00,Emergency,EVENING
+mia.reyes@hospital.ph,2025-09-08,07:00,15:00,Pediatrics,DAY
+mia.reyes@hospital.ph,2025-09-09,15:00,23:00,Pediatrics,EVENING
+mia.reyes@hospital.ph,2025-09-10,07:00,15:00,Pediatrics,DAY
+mia.reyes@hospital.ph,2025-09-11,23:00,07:00,Pediatrics,NIGHT
+mia.reyes@hospital.ph,2025-09-13,07:00,15:00,Pediatrics,DAY
+carlo.dela cruz@hospital.ph,2025-09-08,23:00,07:00,Emergency,NIGHT
+carlo.dela cruz@hospital.ph,2025-09-10,07:00,15:00,Emergency,DAY
+carlo.dela cruz@hospital.ph,2025-09-11,15:00,23:00,Emergency,EVENING
+carlo.dela cruz@hospital.ph,2025-09-12,23:00,07:00,Emergency,NIGHT
+carlo.dela cruz@hospital.ph,2025-09-14,07:00,15:00,Emergency,DAY
+sofia.ramos@hospital.ph,2025-09-08,07:00,15:00,Surgery,DAY
+sofia.ramos@hospital.ph,2025-09-09,07:00,15:00,Surgery,DAY
+sofia.ramos@hospital.ph,2025-09-10,15:00,23:00,Surgery,EVENING
+sofia.ramos@hospital.ph,2025-09-11,07:00,15:00,Surgery,DAY
+sofia.ramos@hospital.ph,2025-09-12,23:00,07:00,Surgery,NIGHT
+marco.tan@hospital.ph,2025-09-08,15:00,23:00,Emergency,EVENING
+marco.tan@hospital.ph,2025-09-09,07:00,15:00,Emergency,DAY
+marco.tan@hospital.ph,2025-09-10,23:00,07:00,Emergency,NIGHT
+marco.tan@hospital.ph,2025-09-12,07:00,15:00,Emergency,DAY
+marco.tan@hospital.ph,2025-09-14,15:00,23:00,Emergency,EVENING
+isabella.lim@hospital.ph,2025-09-08,15:00,23:00,Pediatrics,EVENING
+isabella.lim@hospital.ph,2025-09-09,07:00,15:00,Pediatrics,DAY
+isabella.lim@hospital.ph,2025-09-11,07:00,15:00,Pediatrics,DAY
+isabella.lim@hospital.ph,2025-09-12,15:00,23:00,Pediatrics,EVENING
+isabella.lim@hospital.ph,2025-09-14,07:00,15:00,Pediatrics,DAY
+gabriel.navarro@hospital.ph,2025-09-08,07:00,15:00,Surgery,DAY
+gabriel.navarro@hospital.ph,2025-09-09,15:00,23:00,Surgery,EVENING
+gabriel.navarro@hospital.ph,2025-09-10,07:00,15:00,Surgery,DAY
+gabriel.navarro@hospital.ph,2025-09-11,23:00,07:00,Surgery,NIGHT
+gabriel.navarro@hospital.ph,2025-09-13,07:00,15:00,Surgery,DAY
+camille.mendoza@hospital.ph,2025-09-08,07:00,15:00,Emergency,DAY
+camille.mendoza@hospital.ph,2025-09-09,15:00,23:00,Emergency,EVENING
+camille.mendoza@hospital.ph,2025-09-10,07:00,15:00,Emergency,DAY
+camille.mendoza@hospital.ph,2025-09-11,07:00,15:00,Emergency,DAY
+camille.mendoza@hospital.ph,2025-09-13,23:00,07:00,Emergency,NIGHT
+rafael.aquino@hospital.ph,2025-09-08,23:00,07:00,Pediatrics,NIGHT
+rafael.aquino@hospital.ph,2025-09-09,07:00,15:00,Pediatrics,DAY
+rafael.aquino@hospital.ph,2025-09-10,15:00,23:00,Pediatrics,EVENING
+rafael.aquino@hospital.ph,2025-09-12,07:00,15:00,Pediatrics,DAY
+rafael.aquino@hospital.ph,2025-09-14,07:00,15:00,Pediatrics,DAY
+patricia.bautista@hospital.ph,2025-09-08,15:00,23:00,Surgery,EVENING
+patricia.bautista@hospital.ph,2025-09-09,07:00,15:00,Surgery,DAY
+patricia.bautista@hospital.ph,2025-09-10,23:00,07:00,Surgery,NIGHT
+patricia.bautista@hospital.ph,2025-09-11,07:00,15:00,Surgery,DAY
+patricia.bautista@hospital.ph,2025-09-13,15:00,23:00,Surgery,EVENING
+diego.villanueva@hospital.ph,2025-09-08,07:00,15:00,Internal Medicine,DAY
+diego.villanueva@hospital.ph,2025-09-09,07:00,15:00,Internal Medicine,DAY
+diego.villanueva@hospital.ph,2025-09-10,15:00,23:00,Internal Medicine,EVENING
+diego.villanueva@hospital.ph,2025-09-11,07:00,15:00,Internal Medicine,DAY
+diego.villanueva@hospital.ph,2025-09-13,23:00,07:00,Internal Medicine,NIGHT
+elena.cruz@hospital.ph,2025-09-08,07:00,15:00,Emergency,DAY
+elena.cruz@hospital.ph,2025-09-09,23:00,07:00,Emergency,NIGHT
+elena.cruz@hospital.ph,2025-09-11,15:00,23:00,Emergency,EVENING
+elena.cruz@hospital.ph,2025-09-12,07:00,15:00,Emergency,DAY
+elena.cruz@hospital.ph,2025-09-14,07:00,15:00,Emergency,DAY
+antonio.fernandez@hospital.ph,2025-09-08,15:00,23:00,Internal Medicine,EVENING
+antonio.fernandez@hospital.ph,2025-09-09,23:00,07:00,Internal Medicine,NIGHT
+antonio.fernandez@hospital.ph,2025-09-10,07:00,15:00,Internal Medicine,DAY
+antonio.fernandez@hospital.ph,2025-09-12,15:00,23:00,Internal Medicine,EVENING
+antonio.fernandez@hospital.ph,2025-09-13,07:00,15:00,Internal Medicine,DAY
+julia.torres@hospital.ph,2025-09-08,07:00,15:00,Pediatrics,DAY
+julia.torres@hospital.ph,2025-09-09,15:00,23:00,Pediatrics,EVENING
+julia.torres@hospital.ph,2025-09-10,23:00,07:00,Pediatrics,NIGHT
+julia.torres@hospital.ph,2025-09-12,07:00,15:00,Pediatrics,DAY
+julia.torres@hospital.ph,2025-09-14,15:00,23:00,Pediatrics,EVENING
+miguel.gonzales@hospital.ph,2025-09-08,23:00,07:00,Surgery,NIGHT
+miguel.gonzales@hospital.ph,2025-09-09,07:00,15:00,Surgery,DAY
+miguel.gonzales@hospital.ph,2025-09-10,07:00,15:00,Surgery,DAY
+miguel.gonzales@hospital.ph,2025-09-11,15:00,23:00,Surgery,EVENING
+miguel.gonzales@hospital.ph,2025-09-13,07:00,15:00,Surgery,DAY
+rosa.diaz@hospital.ph,2025-09-08,07:00,15:00,Emergency,DAY
+rosa.diaz@hospital.ph,2025-09-09,15:00,23:00,Emergency,EVENING
+rosa.diaz@hospital.ph,2025-09-10,07:00,15:00,Emergency,DAY
+rosa.diaz@hospital.ph,2025-09-12,23:00,07:00,Emergency,NIGHT
+rosa.diaz@hospital.ph,2025-09-14,07:00,15:00,Emergency,DAY
+fernando.lopez@hospital.ph,2025-09-08,07:00,15:00,Internal Medicine,DAY
+fernando.lopez@hospital.ph,2025-09-09,07:00,15:00,Internal Medicine,DAY
+fernando.lopez@hospital.ph,2025-09-10,23:00,07:00,Internal Medicine,NIGHT
+fernando.lopez@hospital.ph,2025-09-11,15:00,23:00,Internal Medicine,EVENING
+fernando.lopez@hospital.ph,2025-09-13,07:00,15:00,Internal Medicine,DAY
+clara.aguilar@hospital.ph,2025-09-08,15:00,23:00,Obstetrics,EVENING
+clara.aguilar@hospital.ph,2025-09-09,07:00,15:00,Obstetrics,DAY
+clara.aguilar@hospital.ph,2025-09-10,07:00,15:00,Obstetrics,DAY
+clara.aguilar@hospital.ph,2025-09-11,23:00,07:00,Obstetrics,NIGHT
+clara.aguilar@hospital.ph,2025-09-13,07:00,15:00,Obstetrics,DAY
+andres.pascual@hospital.ph,2025-09-08,23:00,07:00,Internal Medicine,NIGHT
+andres.pascual@hospital.ph,2025-09-09,15:00,23:00,Internal Medicine,EVENING
+andres.pascual@hospital.ph,2025-09-10,07:00,15:00,Internal Medicine,DAY
+andres.pascual@hospital.ph,2025-09-11,07:00,15:00,Internal Medicine,DAY
+andres.pascual@hospital.ph,2025-09-14,15:00,23:00,Internal Medicine,EVENING
