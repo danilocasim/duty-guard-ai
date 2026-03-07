@@ -1,0 +1,8 @@
+requesting_doctor_email,target_doctor_email,original_shift_date,target_shift_date,status,reason
+ana.garcia@hospital.ph,luis.santos@hospital.ph,2025-09-10,2025-09-11,APPROVED,Family emergency
+mia.reyes@hospital.ph,julia.torres@hospital.ph,2025-09-11,2025-09-12,APPROVED,Medical appointment
+marco.tan@hospital.ph,carlo.dela cruz@hospital.ph,2025-09-09,2025-09-10,REJECTED,Compliance conflict
+gabriel.navarro@hospital.ph,patricia.bautista@hospital.ph,2025-09-11,2025-09-13,APPROVED,Conference attendance
+camille.mendoza@hospital.ph,rosa.diaz@hospital.ph,2025-09-13,2025-09-14,PENDING,Personal request
+diego.villanueva@hospital.ph,andres.pascual@hospital.ph,2025-09-10,2025-09-11,APPROVED,Childcare conflict
+fernando.lopez@hospital.ph,antonio.fernandez@hospital.ph,2025-09-10,2025-09-12,CANCELLED,No longer needed

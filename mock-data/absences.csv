@@ -1,0 +1,9 @@
+doctor_email,start_date,end_date,absence_type,reason
+isabella.lim@hospital.ph,2025-09-15,2025-09-17,VACATION,Annual leave
+gabriel.navarro@hospital.ph,2025-09-20,2025-09-22,CONFERENCE,Philippine Medical Association summit
+camille.mendoza@hospital.ph,2025-09-18,2025-09-18,SICK_LEAVE,Flu symptoms
+rafael.aquino@hospital.ph,2025-09-25,2025-09-28,VACATION,Family trip
+miguel.gonzales@hospital.ph,2025-09-16,2025-09-16,PERSONAL,Personal matter
+elena.cruz@hospital.ph,2025-09-22,2025-09-24,SICK_LEAVE,Back pain
+andres.pascual@hospital.ph,2025-09-19,2025-09-19,EMERGENCY,Family emergency
+clara.aguilar@hospital.ph,2025-09-26,2025-09-30,VACATION,Holiday leave
